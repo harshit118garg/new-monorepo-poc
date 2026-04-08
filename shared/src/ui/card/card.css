@@ -1,0 +1,68 @@
+:root {
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --card-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  --card-radius: 12px;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Dynamic Padding via Inline Styles or Classes */
+.card-content-wrapper {
+  padding: var(--card-padding);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: var(--card-padding);
+  padding-bottom: 0; /* Header handles its own bottom spacing */
+}
+
+.card-header-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.card-description {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.card-action {
+  margin-left: 16px;
+}
+
+.card-content {
+  padding: var(--card-padding);
+  flex: 1;
+}
+
+.card-footer {
+  padding: var(--card-padding);
+  padding-top: 0;
+  display: flex;
+  align-items: center;
+  border-top: 1px solid transparent; /* Optional divider logic */
+}

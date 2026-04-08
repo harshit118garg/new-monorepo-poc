@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "mono-repo-poc",
+  "version": "1.0.0",
+  "workspaces": [
+    "./root-app",
+    "./shared"
+  ],
+  "dependencies": {
+    "axios": "^1.12.1",
+    "react-router": "^7.14.0",
+    "react-router-dom": "^7.14.0"
+  }
+}

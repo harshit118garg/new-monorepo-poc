@@ -1,0 +1,84 @@
+/* Button.css */
+
+/* Base button styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  white-space: nowrap;
+
+  /* Layout flexibility: fit-content ensures it doesn't 
+     force-stretch unless told to */
+  width: fit-content;
+  max-width: 100%;
+
+  /* Transitions */
+  transition:
+    transform 0.2s cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 0.2s ease,
+    box-shadow 0.2s ease,
+    backdrop-filter 0.3s ease;
+}
+
+/* Hover & Active States */
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  filter: grayscale(1);
+}
+
+/* Variant: Primary */
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+}
+
+/* Variant: Blur (Glassmorphism) */
+.btn-blur {
+  background-color: rgba(37, 99, 235, 0.1);
+  color: #2563eb;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  backdrop-filter: blur(0px);
+}
+
+.btn-blur:hover {
+  backdrop-filter: blur(8px);
+  background-color: rgba(37, 99, 235, 0.15);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+}
+
+/* Layout Modifiers */
+.btn-full-width {
+  width: 100%;
+}
+
+.btn-reverse {
+  flex-direction: row-reverse;
+}
+
+.icon-container {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
